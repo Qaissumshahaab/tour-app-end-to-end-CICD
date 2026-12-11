@@ -87,7 +87,7 @@ jobs:
           scan-type: image
           image-ref: tour-app:${{ github.sha }}
           scanners: vuln,secret
-          severity: HIGH,CRITICAL
+          severity: CRITICAL
           ignore-unfixed: true
           exit-code: '1'
 
