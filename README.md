@@ -185,7 +185,7 @@ In a two-repository design, the application repository would hold the source cod
 
 This design separates application changes from deployment changes. It also lets a team give the GitOps repository its own reviewers, branch protections, and promotion process. For example, CI could update a development environment automatically, while promoting the same image to production requires a reviewed pull request. The trade-off is the extra repository, access configuration, automation, and coordination between the two repositories.
 
-Also `git revert` can be used to rollback in two-repo setup as image tags are directly commited to git if used git write-back in argocd
+Also `git revert` can be used to rollback in two-repo setup as image tags are directly commited to git if used git write-back in argocd.
 
 ### Comparison
 
